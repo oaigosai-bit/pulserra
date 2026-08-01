@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Private EMS training at your home. Your coach arrives with the full system, 20 minutes, twice a week. First session 100 SAR, free when you join.">
+<meta name="theme-color" content="#120E07">
+<meta property="og:title" content="Pulserra | Private EMS Training At Home">
+<meta property="og:description" content="20 minutes. Twice a week. Your coach comes to you.">
+<meta property="og:type" content="website">
+<!-- IMPORTANT: og:url and og:image must be ABSOLUTE urls. Replace the domain below
+     with your live address, e.g. https://yourname.github.io/pulserra/ if you are not
+     using a custom domain. WhatsApp and social previews will not work otherwise. -->
+<meta property="og:url" content="https://pulserra.com/">
+<meta property="og:image" content="https://pulserra.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Pulserra">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Pulserra | Private EMS Training At Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500&family=Alexandria:wght@400;500;600&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#120E07;
+    --ink-2:#1A150C;
+    --ink-3:#241D11;
+    --bone:#F7F2E8;
+    --bone-70:rgba(247,242,232,0.70);
+    --bone-45:rgba(247,242,232,0.45);
+    --brass:#C9A468;
+    --brass-soft:#E3CD9B;
+    --line:rgba(247,242,232,0.09);
+    --line-brass:rgba(201,164,104,0.32);
+    --maxw:1240px;
+    --ease:cubic-bezier(0.22,1,0.36,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;scroll-padding-top:96px;}
+  body{
+    background:var(--ink);color:var(--bone);
+    font-family:'Jost',sans-serif;font-weight:300;font-size:17px;line-height:1.75;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  body.ar{direction:rtl;font-family:'Tajawal',sans-serif;font-weight:400;font-size:17.5px;line-height:2.05;}
+  body.ar .en{display:none !important;}
+  body.en .ar{display:none !important;}
+  body.ar .ar,body.en .en{display:block;}
+  body.ar .ar.i,body.en .en.i{display:inline;}
+
+  .display{font-family:'Bodoni Moda',serif;font-weight:400;line-height:1.06;letter-spacing:-0.012em;}
+  body.ar .display{font-family:'Alexandria',sans-serif;font-weight:500;line-height:1.42;letter-spacing:-0.005em;}
+
+  a{color:inherit;text-decoration:none;}
+  section{position:relative;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(22px,5vw,60px);}
+  ::selection{background:var(--brass);color:var(--ink);}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:6px;}
+
+  .eyebrow{
+    display:flex;align-items:center;gap:14px;text-transform:uppercase;
+    letter-spacing:0.3em;font-size:11.5px;font-weight:500;color:var(--brass);margin-bottom:24px;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--brass);opacity:.65;flex:none;}
+  body.ar .eyebrow{letter-spacing:0.06em;font-size:13px;font-weight:500;}
+
+  header{position:fixed;top:0;left:0;right:0;z-index:60;padding:22px 0;transition:all .5s var(--ease);}
+  header.scrolled{padding:12px 0;background:rgba(18,14,7,0.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line);box-shadow:0 12px 40px rgba(0,0,0,0.35);}
+  .nav-row{display:flex;align-items:center;justify-content:space-between;}
+  .brandmark{display:flex;align-items:center;gap:12px;}
+  .brandmark svg{width:32px;height:32px;flex:none;}
+  .wordmark{font-family:'Bodoni Moda',serif;font-size:19px;letter-spacing:0.3em;text-transform:uppercase;font-weight:400;}
+  .nav-right{display:flex;align-items:center;gap:20px;}
+  .lang-toggle{display:flex;gap:2px;border:1px solid var(--line-brass);border-radius:999px;padding:3px;}
+  .lang-toggle button{
+    background:none;border:none;color:var(--bone-70);padding:6px 15px;border-radius:999px;
+    font-size:12px;letter-spacing:.05em;cursor:pointer;font-family:'Jost',sans-serif;font-weight:500;transition:all .3s var(--ease);
+  }
+  .lang-toggle button.active{background:var(--brass);color:var(--ink);}
+  .nav-cta{display:none;}
+  @media(min-width:900px){
+    .nav-cta{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+      padding:11px 24px;border:1px solid var(--line-brass);border-radius:999px;transition:all .35s var(--ease);}
+    .nav-cta:hover{background:var(--brass);border-color:var(--brass);color:var(--ink);}
+    body.ar .nav-cta{letter-spacing:0;font-size:14px;}
+  }
+
+  .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:142px 0 205px;padding-bottom:clamp(140px,23vh,210px);}
+  #pulse-canvas{
+    position:fixed;inset:0;width:100vw;height:100vh;z-index:0;opacity:.9;pointer-events:none;
+    -webkit-mask-image:radial-gradient(ellipse 78% 68% at 52% 46%, #000 32%, rgba(0,0,0,.55) 62%, transparent 88%);
+    mask-image:radial-gradient(ellipse 78% 68% at 52% 46%, #000 32%, rgba(0,0,0,.55) 62%, transparent 88%);
+  }
+  .hero > .wrap{width:100%;}
+  .hero-inner{position:relative;z-index:2;max-width:900px;}
+  .hero h1{font-size:clamp(46px,7.6vw,104px);max-width:16ch;text-wrap:balance;}
+  .hero h1 em{font-style:italic;color:var(--brass-soft);}
+  body.ar .hero h1{font-size:clamp(38px,7vw,90px);font-style:normal;}
+  body.ar .hero h1 em{font-style:normal;}
+  .hero .lede{margin-top:30px;font-size:clamp(17px,1.65vw,20px);max-width:56ch;color:var(--bone-70);text-wrap:pretty;}
+  body.ar .hero .lede{font-size:clamp(16.5px,1.7vw,20px);}
+  .hero-ctas{display:flex;gap:14px;margin-top:42px;flex-wrap:wrap;align-items:center;}
+  .btn-primary{
+    background:var(--brass);color:var(--ink);padding:17px 36px;border-radius:999px;font-weight:500;
+    font-size:13.5px;letter-spacing:.13em;text-transform:uppercase;display:inline-block;transition:all .35s var(--ease);
+  }
+  .btn-primary:hover{background:var(--brass-soft);transform:translateY(-2px);}
+  body.ar .btn-primary{letter-spacing:0;font-size:15px;font-weight:700;}
+  .btn-text{
+    font-size:13.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:var(--bone-70);
+    display:inline-flex;align-items:center;gap:10px;padding:17px 6px;transition:color .3s var(--ease);
+  }
+  .btn-text:hover{color:var(--brass-soft);}
+  .btn-text .arr{transition:transform .3s var(--ease);}
+  .btn-text:hover .arr{transform:translateX(5px);}
+  body.ar .btn-text{letter-spacing:0;font-size:15px;font-weight:500;}
+  body.ar .btn-text:hover .arr{transform:translateX(-5px);}
+
+  .trial-note{
+    margin-top:20px;font-size:14px;color:var(--bone-70);display:flex;align-items:center;gap:11px;flex-wrap:wrap;max-width:56ch;
+  }
+  .trial-note b{color:var(--brass-soft);font-weight:500;}
+  .trial-note .tick{
+    width:19px;height:19px;border-radius:50%;border:1px solid var(--line-brass);
+    display:inline-flex;align-items:center;justify-content:center;font-size:10px;color:var(--brass);flex:none;
+  }
+  body.ar .trial-note{font-size:15px;}
+  .proof{
+    margin-top:66px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    max-width:640px;border-top:1px solid var(--line);padding-top:30px;
+  }
+  .proof-item{padding-inline-end:20px;border-inline-end:1px solid var(--line);}
+  .proof-item:last-child{border-inline-end:none;padding-inline-end:0;}
+  @media(max-width:560px){
+    .proof{grid-template-columns:1fr 1fr;gap:24px 0;max-width:420px;}
+    .proof-item:nth-child(2){border-inline-end:none;}
+    .proof-item:nth-child(3){padding-top:24px;border-top:1px solid var(--line);grid-column:1 / -1;border-inline-end:none;}
+  }
+  .proof-item .n{font-family:'Bodoni Moda',serif;font-size:clamp(30px,3.4vw,42px);color:var(--brass-soft);line-height:1;}
+  body.ar .proof-item .n{font-family:'Alexandria',sans-serif;font-weight:600;}
+  .proof-item .l{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone-45);margin-top:12px;font-weight:400;}
+  body.ar .proof-item .l{letter-spacing:0;font-size:14px;}
+
+  header,section,footer{position:relative;z-index:1;}
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(66px,9vw,112px) 0;background:var(--ink-2);}
+  .strip p{font-family:'Bodoni Moda',serif;font-size:clamp(25px,3.3vw,40px);line-height:1.42;max-width:960px;font-weight:400;}
+  body.ar .strip p{font-family:'Alexandria',sans-serif;font-weight:400;font-size:clamp(21px,2.9vw,33px);line-height:1.8;}
+  .strip .mute{color:var(--bone-45);}
+  .strip .gold{color:var(--brass-soft);font-style:italic;}
+  body.ar .strip .gold{font-style:normal;}
+
+  .pad{padding:clamp(94px,12vw,160px) 0;}
+  .section-head{max-width:700px;margin-bottom:clamp(52px,7vw,84px);}
+  .section-head h2{font-size:clamp(36px,4.8vw,60px);}
+  body.ar .section-head h2{font-size:clamp(29px,4vw,50px);}
+  .section-head .sub{color:var(--bone-70);margin-top:22px;font-size:17px;max-width:540px;}
+
+  .persona-grid{display:grid;grid-template-columns:1fr;gap:clamp(56px,6vw,76px);}
+  @media(min-width:980px){.persona-grid{grid-template-columns:1fr 1fr;gap:68px;}}
+  .persona .tag{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;color:var(--brass);}
+  body.ar .persona .tag{letter-spacing:.04em;font-size:13px;}
+  .persona h3{font-size:clamp(29px,2.9vw,38px);margin-top:16px;}
+  body.ar .persona h3{font-size:clamp(24px,2.5vw,32px);}
+  .persona .desc{color:var(--bone-70);margin-top:18px;font-size:16px;max-width:470px;}
+
+  .tiers{margin-top:40px;border-top:1px solid var(--line);}
+  .tier{display:flex;justify-content:space-between;align-items:flex-start;gap:26px;padding:28px 4px;border-bottom:1px solid var(--line);position:relative;}
+  .tier::after{content:"";position:absolute;bottom:-1px;inset-inline-start:0;height:1px;width:0;background:var(--brass);transition:width .55s var(--ease);}
+  .tier:hover::after{width:100%;}
+  .tier .tname{font-family:'Bodoni Moda',serif;font-size:21px;letter-spacing:.01em;}
+  body.ar .tier .tname{font-family:'Alexandria',sans-serif;font-weight:500;font-size:19px;}
+  .sessions{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;color:var(--brass-soft);letter-spacing:.03em;}
+  body.ar .sessions{font-size:14.5px;}
+  .sessions b{font-family:'Bodoni Moda',serif;font-size:17px;font-weight:500;}
+  body.ar .sessions b{font-family:'Alexandria',sans-serif;font-weight:600;font-size:16px;}
+  .tier ul{list-style:none;margin-top:12px;max-width:340px;}
+  .tier li{color:var(--bone-45);font-size:13.5px;line-height:1.65;padding-inline-start:16px;position:relative;margin-bottom:5px;}
+  body.ar .tier li{font-size:14.5px;line-height:1.9;}
+  .tier li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:6px;height:1px;background:var(--brass);opacity:.75;}
+  .tier .tprice{text-align:end;flex:none;}
+  .tier .tprice .amount{font-family:'Bodoni Moda',serif;font-size:21px;color:var(--brass-soft);white-space:nowrap;font-variant-numeric:tabular-nums;unicode-bidi:isolate;}
+  body.ar .tier .tprice .amount{font-family:'Alexandria',sans-serif;font-weight:600;font-size:18px;}
+  .tier .tprice .per{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--bone-45);margin-top:7px;}
+  body.ar .tier .tprice .per{letter-spacing:0;font-size:13px;}
+  .price-note{margin-top:24px;font-size:13.5px;color:var(--bone-45);max-width:450px;}
+  @media(max-width:600px){
+    .tier{flex-direction:column;gap:12px;}
+    .tier .tprice{text-align:start;display:flex;align-items:baseline;gap:12px;}
+    .tier .tprice .per{margin-top:0;}
+  }
+
+  .alt{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  .coach-grid{display:grid;grid-template-columns:1fr;gap:44px;}
+  @media(min-width:780px){.coach-grid{grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,54px);}}
+  .coach-photo{width:100%;border-radius:999px 999px 0 0;overflow:hidden;line-height:0;transition:transform .6s var(--ease);}
+  .coach-card:hover .coach-photo{transform:translateY(-6px);}
+  .coach-photo svg{width:100%;height:auto;display:block;}
+  .coach-body{padding:28px 6px 0;}
+  .coach-body h4{font-family:'Bodoni Moda',serif;font-size:25px;letter-spacing:.01em;}
+  body.ar .coach-body h4{font-family:'Alexandria',sans-serif;font-weight:500;font-size:22px;}
+  .coach-body .role{color:var(--brass);font-size:11.5px;text-transform:uppercase;letter-spacing:.24em;margin-top:9px;font-weight:500;}
+  body.ar .coach-body .role{letter-spacing:.03em;font-size:13.5px;}
+  .coach-body .bio{color:var(--bone-70);font-size:15px;margin-top:15px;}
+  .coach-card.pending .coach-photo{border:1px dashed var(--line-brass);border-bottom:none;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;}
+  .coach-card.pending .plus{font-family:'Bodoni Moda',serif;font-size:40px;color:var(--brass);line-height:1;}
+
+  .how-grid{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line);}
+  @media(min-width:840px){.how-grid{grid-template-columns:repeat(4,1fr);}}
+  .how-step{padding:40px 30px 44px 0;border-bottom:1px solid var(--line);}
+  body.ar .how-step{padding:40px 0 44px 30px;}
+  @media(min-width:840px){.how-step{border-bottom:none;border-inline-end:1px solid var(--line);}.how-step:last-child{border-inline-end:none;}}
+    .how-step .num{font-family:'Bodoni Moda',serif;font-size:14px;color:var(--brass);letter-spacing:.2em;}
+  .suit-band{display:grid;grid-template-columns:1fr;gap:44px;align-items:center;margin-top:clamp(48px,6vw,72px);}
+  @media(min-width:900px){.suit-band{grid-template-columns:0.85fr 1.15fr;gap:64px;}}
+  .suit-figure{border:1px solid var(--line);border-radius:22px;background:var(--ink-3);padding:30px;}
+  .suit-figure svg{width:100%;height:auto;display:block;}
+  .suit-points{display:grid;gap:24px;}
+  .suit-point{display:flex;gap:18px;align-items:flex-start;}
+  .suit-point .dot{width:9px;height:9px;border-radius:50%;background:var(--brass);margin-top:9px;flex:none;box-shadow:0 0 12px rgba(201,164,104,.7);}
+  .suit-point h6{font-family:'Bodoni Moda',serif;font-weight:500;font-size:19px;}
+  body.ar .suit-point h6{font-family:'Alexandria',sans-serif;font-weight:500;font-size:17.5px;}
+  .suit-point p{color:var(--bone-70);font-size:15px;margin-top:7px;max-width:52ch;}
+  .how-step h5{font-family:'Bodoni Moda',serif;font-weight:400;font-size:23px;margin-top:20px;}
+  body.ar .how-step h5{font-family:'Alexandria',sans-serif;font-weight:500;font-size:20px;}
+  .how-step p{color:var(--bone-70);font-size:15px;margin-top:13px;}
+
+  .quotes{display:grid;grid-template-columns:1fr;gap:28px;}
+  @media(min-width:900px){.quotes{grid-template-columns:repeat(2,1fr);gap:32px;}}
+  .quote{border:1px solid var(--line);border-radius:20px;padding:clamp(30px,4vw,44px);background:var(--ink-3);transition:border-color .4s var(--ease),transform .5s var(--ease);}
+  .quote:hover{transform:translateY(-4px);}
+  .quote:hover{border-color:var(--line-brass);}
+  .quote .mark{font-family:'Bodoni Moda',serif;font-size:52px;color:var(--brass);line-height:.6;opacity:.55;}
+  .quote p{font-family:'Bodoni Moda',serif;font-size:clamp(19px,2vw,23px);line-height:1.5;margin-top:20px;}
+  body.ar .quote p{font-family:'Alexandria',sans-serif;font-weight:400;font-size:clamp(17px,1.8vw,20px);line-height:1.85;}
+  .quote .who{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:13.5px;color:var(--bone-45);letter-spacing:.06em;}
+  body.ar .quote .who{letter-spacing:0;font-size:14.5px;}
+  .quote .who b{color:var(--brass-soft);font-weight:500;}
+
+  footer{padding:clamp(74px,9vw,124px) 0 58px;}
+  .footer-cta{
+    border:1px solid var(--line-brass);border-radius:30px;padding:clamp(58px,8vw,96px) clamp(26px,6vw,76px);text-align:center;
+    background:radial-gradient(ellipse at 50% 125%, rgba(122,49,64,0.38), transparent 66%), var(--ink-2);
+  }
+  .footer-cta h3{font-size:clamp(30px,4vw,50px);max-width:700px;margin:0 auto;}
+  body.ar .footer-cta h3{font-size:clamp(25px,3.4vw,42px);}
+  .footer-cta .hero-ctas{justify-content:center;margin-top:40px;}
+  .footer-cta .fine{margin-top:26px;font-size:13.5px;color:var(--bone-45);}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:66px;flex-wrap:wrap;gap:20px;color:var(--bone-45);font-size:13px;}
+  .footer-bottom .links{display:flex;gap:28px;}
+  .footer-bottom .links a:hover{color:var(--brass-soft);}
+
+  /* Floating WhatsApp button */
+  .wa{
+    position:fixed;
+    bottom:24px;
+    bottom:calc(24px + env(safe-area-inset-bottom, 0px));
+    right:24px;
+    z-index:70;
+    width:60px;height:60px;border-radius:50%;
+    align-items:center;justify-content:center;
+    background:linear-gradient(145deg,var(--brass-soft),var(--brass));
+    box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 1px rgba(227,205,155,.28);
+    transition:transform .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  body.en .wa.ar, body.ar .wa.en{display:none !important;}
+  body.en .wa.en, body.ar .wa.ar{display:flex;}
+  .wa svg{width:31px;height:31px;display:block;position:relative;z-index:2;}
+  .wa:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 16px 40px rgba(0,0,0,.55), 0 0 0 1px rgba(227,205,155,.5);}
+  .wa::before{
+    content:"";position:absolute;inset:0;border-radius:50%;
+    border:1px solid var(--brass);
+    animation:wa-pulse 2.8s var(--ease) infinite;
+  }
+  @keyframes wa-pulse{
+    0%{transform:scale(1);opacity:.55;}
+    70%{transform:scale(1.65);opacity:0;}
+    100%{transform:scale(1.65);opacity:0;}
+  }
+  .wa .tip{
+    position:absolute;right:74px;top:50%;transform:translateY(-50%) translateX(6px);
+    white-space:nowrap;background:var(--ink-2);color:var(--bone);
+    border:1px solid var(--line-brass);border-radius:999px;
+    padding:9px 16px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;
+    opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease);
+  }
+  body.ar .wa .tip{right:auto;left:74px;letter-spacing:0;text-transform:none;font-size:14px;transform:translateY(-50%) translateX(-6px);}
+  .wa:hover .tip{opacity:1;transform:translateY(-50%) translateX(0);}
+  @media(max-width:760px){
+    .wa{width:56px;height:56px;right:18px;bottom:18px;bottom:calc(18px + env(safe-area-inset-bottom, 0px));}
+    .wa svg{width:29px;height:29px;}
+    .wa .tip{display:none;}
+  }
+  .reveal{opacity:1;}
+  html.js-anim .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);}
+  html.js-anim .reveal.in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    html.js-anim .reveal{opacity:1;transform:none;}
+    *{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body class="en">
+<canvas id="pulse-canvas"></canvas>
+
+
+<header id="site-header">
+  <div class="wrap nav-row">
+    <div class="brandmark">
+      <svg viewBox="0 0 120 120" aria-label="Pulserra" shape-rendering="geometricPrecision"><g transform="translate(60,60)"><circle r="46" fill="none" stroke="#C9A468" stroke-width="3.2" opacity="0.55"/><circle r="34" fill="none" stroke="#C9A468" stroke-width="2" opacity="0.28"/><path d="M -30 0 L -16 0 L -10 -17 L -2 15 L 6 -22 L 13 0 L 30 0" fill="none" stroke="#E3CD9B" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+      <div class="wordmark">Pulserra</div>
+    </div>
+    <div class="nav-right">
+      <a class="nav-cta" href="#book"><span class="en i">Book Your First Session</span><span class="ar i">احجز جلستك الأولى</span></a>
+      <div class="lang-toggle">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-ar" onclick="setLang('ar')">عربي</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+    <div class="eyebrow reveal"><span class="en i">Private EMS Training</span><span class="ar i">تدريب EMS الخاص</span></div>
+    <h1 class="display reveal">
+      <span class="en">20 minutes<br>Twice a week<br><em>That is all it takes</em></span>
+      <span class="ar">20 دقيقة،<br>مرتين بالأسبوع،<br><em>وبس</em></span>
+    </h1>
+    <p class="lede reveal">
+      <span class="en">Your coach arrives at your door with the full EMS system. You train. They leave. The results stay. No traffic, no crowds, no membership you never use.</span>
+      <span class="ar">مدربك يوصل لباب بيتك بكامل جهاز EMS، تتمرن وهو يمشي، وتبقى النتيجة معك. بلا زحمة، بلا طريق، وبلا اشتراك ما تستخدمه.</span>
+    </p>
+    <div class="hero-ctas reveal">
+      <a class="btn-primary" href="#book"><span class="en i">Book Your First Session</span><span class="ar i">احجز جلستك الأولى</span></a>
+      <a class="btn-text" href="#offers"><span class="en i">See memberships</span><span class="ar i">شوف العضويات</span><span class="arr"><span class="en i">&rarr;</span><span class="ar i">&larr;</span></span></a>
+    </div>
+    <div class="trial-note reveal">
+      <span class="tick">&#10003;</span>
+      <span class="en i">First session <b>100 SAR</b>, and it is <b>fully free</b> the moment you join.</span>
+      <span class="ar i">الجلسة الأولى بـ <b>100 ريال</b>، وتصير <b>مجانية بالكامل</b> لحظة اشتراكك.</span>
+    </div>
+    <div class="proof reveal">
+      <div class="proof-item"><div class="n">20<span style="font-size:.5em">min</span></div><div class="l"><span class="en i">Per Session</span><span class="ar i">مدة الجلسة</span></div></div>
+      <div class="proof-item"><div class="n">24/7</div><div class="l"><span class="en i">WhatsApp Coach</span><span class="ar i">مدربك على واتساب</span></div></div>
+      <div class="proof-item"><div class="n">0</div><div class="l"><span class="en i">Minutes Commuting</span><span class="ar i">دقيقة في الطريق</span></div></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="wrap">
+    <p class="reveal">
+      <span class="en"><span class="mute">You already know you should train.</span> The problem was never willpower, it was everything in the way. Pulserra removes all of it and brings the session <span class="gold">to your living room.</span></span>
+      <span class="ar"><span class="mute">أنت تعرف إنك لازم تتمرن.</span> المشكلة ما كانت أبدًا في العزيمة، المشكلة في كل اللي بينك وبين التمرين. Pulserra تشيل هذا كله، وتجيب لك الجلسة <span class="gold">لين صالتك.</span></span>
+    </p>
+  </div>
+</section>
+
+<section class="pad" id="offers">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="en i">Memberships</span><span class="ar i">العضويات</span></div>
+      <h2 class="display"><span class="en">Pick your pace, we handle the rest</span><span class="ar">اختر إيقاعك، وخلّ الباقي علينا</span></h2>
+      <p class="sub"><span class="en">Every membership includes your own dedicated coach, all equipment delivered, and unlimited WhatsApp access to your coach around the clock.</span><span class="ar">كل عضوية تشمل مدربك الخاص، وكل المعدات توصل لك، وتواصل غير محدود مع مدربك على واتساب على مدار الساعة.</span></p>
+    </div>
+
+    <div class="persona-grid">
+
+      <div class="persona reveal">
+        <div class="tag"><span class="en i">Pulse Solo</span><span class="ar i">Pulse Solo</span></div>
+        <h3 class="display"><span class="en">Train alone, never unsupported</span><span class="ar">تتدرب لحالك، وما تُترك لحالك</span></h3>
+        <p class="desc"><span class="en">Built for professionals with no hour to spare and new mothers rebuilding strength on their own terms, with female coaches and postpartum safe programming available on request.</span><span class="ar">مصمّم للمشغولين اللي ما عندهم ساعة زيادة، وللأمهات الجدد اللي يستعدن قوتهن بطريقتهن، مع مدربات ومتابعة آمنة بعد الولادة عند الطلب.</span></p>
+        <div class="tiers">
+
+          <div class="tier">
+            <div>
+              <div class="tname">Pulse Start</div>
+              <div class="sessions"><b>8</b> <span class="en i">sessions monthly</span><span class="ar i">جلسات شهريًا</span></div>
+              <ul>
+                <li><span class="en">Full EMS system delivered and set up</span><span class="ar">جهاز EMS كامل يوصل ويُجهّز لك</span></li>
+                <li><span class="en">24/7 WhatsApp access to your coach</span><span class="ar">تواصل مع مدربك على واتساب 24/7</span></li>
+                <li><span class="en">Monthly progress check</span><span class="ar">متابعة تقدم شهرية</span></li>
+              </ul>
+            </div>
+            <div class="tprice"><span class="amount"><span class="en i">2,400 SAR</span><span class="ar i">2,400 ريال</span></span><span class="per"><span class="en i">Monthly</span><span class="ar i">شهريًا</span></span></div>
+          </div>
+
+          <div class="tier">
+            <div>
+              <div class="tname">Pulse Elite</div>
+              <div class="sessions"><b>12</b> <span class="en i">sessions monthly</span><span class="ar i">جلسة شهريًا</span></div>
+              <ul>
+                <li><span class="en">Everything in Start, plus priority booking</span><span class="ar">كل مزايا Start، مع أولوية في الحجز</span></li>
+                <li><span class="en">24/7 WhatsApp access to your coach</span><span class="ar">تواصل مع مدربك على واتساب 24/7</span></li>
+                <li><span class="en">Full body composition assessment monthly</span><span class="ar">تحليل شامل لتكوين الجسم كل شهر</span></li>
+                <li><span class="en">Nutrition guidance built around your week</span><span class="ar">إرشاد غذائي مبني على أسبوعك</span></li>
+              </ul>
+            </div>
+            <div class="tprice"><span class="amount"><span class="en i">4,200 SAR</span><span class="ar i">4,200 ريال</span></span><span class="per"><span class="en i">Monthly</span><span class="ar i">شهريًا</span></span></div>
+          </div>
+
+          <div class="tier">
+            <div>
+              <div class="tname">Pulse Concierge</div>
+              <div class="sessions"><b>16</b> <span class="en i">sessions monthly</span><span class="ar i">جلسة شهريًا</span></div>
+              <ul>
+                <li><span class="en">Same coach every session, permanently reserved</span><span class="ar">نفس المدرب في كل جلسة، محجوز لك دائمًا</span></li>
+                <li><span class="en">24/7 WhatsApp access to your coach</span><span class="ar">تواصل مع مدربك على واتساب 24/7</span></li>
+                <li><span class="en">Book any hour, any day, including weekends</span><span class="ar">احجز أي ساعة وأي يوم، حتى نهاية الأسبوع</span></li>
+                <li><span class="en">Recovery and mobility sessions included</span><span class="ar">جلسات استشفاء ومرونة مشمولة</span></li>
+              </ul>
+            </div>
+            <div class="tprice"><span class="amount"><span class="en i">7,500 SAR</span><span class="ar i">7,500 ريال</span></span><span class="per"><span class="en i">Monthly</span><span class="ar i">شهريًا</span></span></div>
+          </div>
+        </div>
+        <p class="price-note"><span class="en">Your 100 SAR first session is waived entirely when you join. Final rate confirmed at that session, based on your area and preferred coach.</span><span class="ar">الـ 100 ريال للجلسة الأولى تُلغى بالكامل عند اشتراكك. والسعر النهائي يتحدد في تلك الجلسة حسب منطقتك والمدرب المفضل لك.</span></p>
+      </div>
+
+      <div class="persona reveal">
+        <div class="tag"><span class="en i">Pulse Duo</span><span class="ar i">Pulse Duo</span></div>
+        <h3 class="display"><span class="en">The one who shows up for you</span><span class="ar">اللي يحضر معك، يكمّل معك</span></h3>
+        <p class="desc"><span class="en">Couples who train together stay consistent far longer than those who train alone. One coach, one schedule, one shared progress report, and two people who stop letting each other skip.</span><span class="ar">الأزواج اللي يتدربون سوا يستمرون أطول بكثير من اللي يتدرب لحاله. مدرب واحد، جدول واحد، تقرير تقدم مشترك، وشخصان ما يسمحون لبعض بالتأجيل.</span></p>
+        <div class="tiers">
+
+          <div class="tier">
+            <div>
+              <div class="tname">Duo Essential</div>
+              <div class="sessions"><b>8</b> <span class="en i">joint sessions monthly</span><span class="ar i">جلسات مشتركة شهريًا</span></div>
+              <ul>
+                <li><span class="en">Two EMS systems delivered every session</span><span class="ar">جهازين EMS يوصلون كل جلسة</span></li>
+                <li><span class="en">24/7 WhatsApp access for both of you</span><span class="ar">تواصل على واتساب 24/7 لكما معًا</span></li>
+                <li><span class="en">Shared progress dashboard</span><span class="ar">لوحة تقدم مشتركة</span></li>
+              </ul>
+            </div>
+            <div class="tprice"><span class="amount"><span class="en i">4,200 SAR</span><span class="ar i">4,200 ريال</span></span><span class="per"><span class="en i">Monthly</span><span class="ar i">شهريًا</span></span></div>
+          </div>
+
+          <div class="tier">
+            <div>
+              <div class="tname">Duo Elite</div>
+              <div class="sessions"><b>12</b> <span class="en i">joint sessions monthly</span><span class="ar i">جلسة مشتركة شهريًا</span></div>
+              <ul>
+                <li><span class="en">Everything in Essential, plus priority booking</span><span class="ar">كل مزايا Essential، مع أولوية في الحجز</span></li>
+                <li><span class="en">24/7 WhatsApp access for both of you</span><span class="ar">تواصل على واتساب 24/7 لكما معًا</span></li>
+                <li><span class="en">Monthly joint assessment and goal reset</span><span class="ar">تقييم مشترك شهري وإعادة ضبط الأهداف</span></li>
+              </ul>
+            </div>
+            <div class="tprice"><span class="amount"><span class="en i">6,800 SAR</span><span class="ar i">6,800 ريال</span></span><span class="per"><span class="en i">Monthly</span><span class="ar i">شهريًا</span></span></div>
+          </div>
+
+          <div class="tier">
+            <div>
+              <div class="tname">Duo Concierge</div>
+              <div class="sessions"><b>16</b> <span class="en i">joint sessions monthly</span><span class="ar i">جلسة مشتركة شهريًا</span></div>
+              <ul>
+                <li><span class="en">Dedicated coaching team reserved for you</span><span class="ar">فريق تدريب مخصص ومحجوز لكما</span></li>
+                <li><span class="en">24/7 WhatsApp access for both of you</span><span class="ar">تواصل على واتساب 24/7 لكما معًا</span></li>
+                <li><span class="en">Any hour, any day, fully flexible</span><span class="ar">أي ساعة وأي يوم، مرونة كاملة</span></li>
+                <li><span class="en">Recovery sessions and private member events</span><span class="ar">جلسات استشفاء وفعاليات خاصة للأعضاء</span></li>
+              </ul>
+            </div>
+            <div class="tprice"><span class="amount"><span class="en i">11,000 SAR</span><span class="ar i">11,000 ريال</span></span><span class="per"><span class="en i">Monthly</span><span class="ar i">شهريًا</span></span></div>
+          </div>
+        </div>
+        <p class="price-note"><span class="en">Two dedicated places, one seamless experience. Your 100 SAR first session covers you both and is waived entirely when you join.</span><span class="ar">مكانان مخصصان وتجربة واحدة متكاملة. الـ 100 ريال للجلسة الأولى تشملكما معًا، وتُلغى بالكامل عند اشتراككما.</span></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="coaches">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="en i">Your Coaches</span><span class="ar i">مدربوك</span></div>
+      <h2 class="display"><span class="en">One coach, yours</span><span class="ar">مدرب واحد، مدربك أنت</span></h2>
+      <p class="sub"><span class="en">You will never be handed to whoever is available. Your coach learns your body, your home and your limits, and stays with you.</span><span class="ar">ما راح تُسلّم لأي مدرب متاح. مدربك يتعلم جسمك وبيتك وحدودك، ويستمر معك.</span></p>
+    </div>
+
+    <div class="coach-grid">
+      <div class="coach-card reveal">
+        <div class="coach-photo">
+          <svg viewBox="0 0 480 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pulserra coach in EMS suit" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <clipPath id="arch"><path d="M0 240 A240 240 0 0 1 480 240 L480 640 L0 640 Z"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#33291B"/><stop offset="55%" stop-color="#20190F"/><stop offset="100%" stop-color="#141008"/>
+  </linearGradient>
+  <radialGradient id="keylight" cx="0.30" cy="0.20" r="0.75">
+    <stop offset="0%" stop-color="#C9A468" stop-opacity="0.38"/>
+    <stop offset="60%" stop-color="#C9A468" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="#C9A468" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="body" x1="0.15" y1="0" x2="0.9" y2="0.6">
+    <stop offset="0%" stop-color="#4A3A24"/><stop offset="28%" stop-color="#2A2114"/>
+    <stop offset="70%" stop-color="#15100A"/><stop offset="100%" stop-color="#0C0905"/>
+  </linearGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0.3">
+    <stop offset="0%" stop-color="#E3CD9B" stop-opacity="0.85"/>
+    <stop offset="45%" stop-color="#C9A468" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#C9A468" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0A0804" stop-opacity="0"/><stop offset="100%" stop-color="#0A0804" stop-opacity="0.9"/>
+  </linearGradient>
+</defs>
+
+<g clip-path="url(#arch)">
+  <rect width="480" height="640" fill="url(#bg)"/>
+  <rect width="480" height="640" fill="url(#keylight)"/>
+
+  <!-- hair bun behind head -->
+  <path d="M272 118 q30 4 30 30 q0 26 -28 30 q10 -30 -2 -60 Z" fill="#1A140C"/>
+
+  <g fill="url(#body)">
+    <!-- head with hair sweeping back -->
+    <path d="M240 96
+             q40 0 42 44
+             q1 22 -6 38
+             q-7 17 -22 20
+             q-8 2 -16 -1
+             q-16 -5 -22 -22
+             q-6 -16 -5 -37
+             q2 -42 29 -42 Z"/>
+    <!-- hair crown volume -->
+    <path d="M209 138 q-4 -44 33 -46 q34 -2 42 32 q3 12 1 22 q-6 -26 -26 -32 q-24 -7 -38 8 q-9 9 -12 16 Z" fill="#1C160D"/>
+    <!-- neck and trapezius -->
+    <path d="M224 190 q17 12 34 0 l2 26 q-19 10 -38 0 Z"/>
+    <!-- torso, shoulders to hip, cropped low -->
+    <path d="M222 214
+             q-28 6 -48 22
+             q-18 15 -22 42
+             q-5 34 -3 74
+             q2 52 6 106
+             q3 44 4 86
+             l166 0
+             q1 -42 4 -86
+             q4 -54 6 -106
+             q2 -40 -3 -74
+             q-4 -27 -22 -42
+             q-20 -16 -48 -22
+             q-20 8 -40 0 Z"/>
+    <!-- left arm, hanging with slight elbow bend -->
+    <path d="M156 246
+             q-16 20 -20 56
+             q-4 34 0 66
+             q3 26 8 46
+             l22 -5
+             q-5 -20 -7 -44
+             q-3 -30 0 -60
+             q3 -30 12 -46 Z"/>
+    <!-- right arm -->
+    <path d="M324 246
+             q16 20 20 56
+             q4 34 0 66
+             q-3 26 -8 46
+             l-22 -5
+             q5 -20 7 -44
+             q3 -30 0 -60
+             q-3 -30 -12 -46 Z"/>
+  </g>
+
+  <!-- rim light along the lit edge, this is what sells it as a photograph -->
+  <g fill="url(#rim)">
+    <path d="M240 96 q-27 0 -29 42 q-1 21 5 37 l-7 3 q-8 -19 -7 -42 q2 -46 38 -46 Z"/>
+    <path d="M222 214 q-28 6 -48 22 q-18 15 -22 42 q-5 34 -3 74 q2 52 6 106 l-9 1 q-4 -54 -6 -107 q-2 -41 3 -76 q5 -29 24 -45 q21 -17 51 -23 Z"/>
+    <path d="M156 246 q-16 20 -20 56 q-4 34 0 66 q3 26 8 46 l-9 2 q-6 -21 -9 -48 q-4 -33 0 -68 q4 -38 22 -58 Z"/>
+  </g>
+
+  <!-- EMS suit: harness straps that follow the body contour -->
+  <g fill="none" stroke="#C9A468" stroke-width="2" opacity="0.72" stroke-linecap="round">
+    <path d="M212 232 q28 12 56 0"/>
+    <path d="M206 272 q34 14 68 0"/>
+    <path d="M204 330 q36 14 72 0"/>
+    <path d="M206 388 q34 13 68 0"/>
+    <path d="M240 232 L240 400"/>
+    <path d="M210 236 q-6 82 -4 162"/>
+    <path d="M270 236 q6 82 4 162"/>
+  </g>
+  <g fill="#E3CD9B" opacity="0.92">
+    <circle cx="211" cy="272" r="3.6"/><circle cx="269" cy="272" r="3.6"/>
+    <circle cx="207" cy="330" r="3.6"/><circle cx="273" cy="330" r="3.6"/>
+    <circle cx="240" cy="301" r="3.6"/>
+    <circle cx="212" cy="388" r="3.2"/><circle cx="268" cy="388" r="3.2"/>
+  </g>
+
+  <rect y="470" width="480" height="170" fill="url(#floor)"/>
+</g>
+<path d="M0 240 A240 240 0 0 1 480 240 L480 640 L0 640 Z" fill="none" stroke="#C9A468" stroke-width="1.3" opacity="0.5"/>
+</svg>
+        </div>
+        <div class="coach-body">
+          <h4>Nour</h4>
+          <div class="role"><span class="en i">Head Coach</span><span class="ar i">المدربة الأولى</span></div>
+          <p class="bio"><span class="en">Sets the coaching standard at Pulserra and leads all postpartum safe programming. Full credentials publishing shortly.</span><span class="ar">تضع معيار التدريب في Pulserra وتقود كل البرامج الآمنة بعد الولادة. الاعتمادات الكاملة تُنشر قريبًا.</span></p>
+        </div>
+      </div>
+
+      <div class="coach-card reveal">
+        <div class="coach-photo">
+          <svg viewBox="0 0 480 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pulserra coach in EMS suit" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <clipPath id="archS"><path d="M0 240 A240 240 0 0 1 480 240 L480 640 L0 640 Z"/></clipPath>
+  <linearGradient id="bgS" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#33291B"/><stop offset="55%" stop-color="#20190F"/><stop offset="100%" stop-color="#141008"/>
+  </linearGradient>
+  <radialGradient id="keyS" cx="0.30" cy="0.20" r="0.75">
+    <stop offset="0%" stop-color="#C9A468" stop-opacity="0.38"/>
+    <stop offset="60%" stop-color="#C9A468" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="#C9A468" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bodyS" x1="0.15" y1="0" x2="0.9" y2="0.6">
+    <stop offset="0%" stop-color="#4A3A24"/><stop offset="28%" stop-color="#2A2114"/>
+    <stop offset="70%" stop-color="#15100A"/><stop offset="100%" stop-color="#0C0905"/>
+  </linearGradient>
+  <linearGradient id="rimS" x1="0" y1="0" x2="1" y2="0.3">
+    <stop offset="0%" stop-color="#E3CD9B" stop-opacity="0.85"/>
+    <stop offset="45%" stop-color="#C9A468" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#C9A468" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="floorS" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0A0804" stop-opacity="0"/><stop offset="100%" stop-color="#0A0804" stop-opacity="0.9"/>
+  </linearGradient>
+</defs>
+
+<g clip-path="url(#archS)">
+  <rect width="480" height="640" fill="url(#bgS)"/>
+  <rect width="480" height="640" fill="url(#keyS)"/>
+
+  <g fill="url(#bodyS)">
+    <!-- head, short hair, squarer jaw -->
+    <path d="M240 100
+             q38 0 40 42
+             q1 20 -5 35
+             q-8 19 -25 21
+             q-3 0 -6 0
+             q-17 -2 -25 -21
+             q-6 -15 -5 -35
+             q2 -42 26 -42 Z"/>
+    <path d="M212 136 q-3 -40 30 -42 q32 -2 38 30 q1 8 0 14 q-8 -20 -28 -23 q-25 -4 -35 12 Z" fill="#1C160D"/>
+    <!-- thicker neck -->
+    <path d="M222 192 q18 13 36 0 l3 24 q-21 11 -42 0 Z"/>
+    <!-- broader torso, wider lats, narrower hips -->
+    <path d="M220 216
+             q-34 7 -56 26
+             q-20 17 -24 48
+             q-5 36 -2 76
+             q3 52 7 104
+             q3 42 4 82
+             l182 0
+             q1 -40 4 -82
+             q4 -52 7 -104
+             q3 -40 -2 -76
+             q-4 -31 -24 -48
+             q-22 -19 -56 -26
+             q-20 9 -40 0 Z"/>
+    <!-- arms, slightly away from body, bigger deltoids -->
+    <path d="M146 252
+             q-18 22 -22 60
+             q-4 36 0 70
+             q3 27 9 48
+             l24 -6
+             q-6 -21 -8 -46
+             q-3 -32 0 -64
+             q3 -32 14 -50 Z"/>
+    <path d="M334 252
+             q18 22 22 60
+             q4 36 0 70
+             q-3 27 -9 48
+             l-24 -6
+             q6 -21 8 -46
+             q3 -32 0 -64
+             q-3 -32 -14 -50 Z"/>
+  </g>
+
+  <g fill="url(#rimS)">
+    <path d="M240 100 q-24 0 -26 42 q-1 20 5 35 l-7 3 q-7 -17 -6 -40 q2 -44 34 -44 Z"/>
+    <path d="M220 216 q-34 7 -56 26 q-20 17 -24 48 q-5 36 -2 76 q3 52 7 104 l-10 1 q-4 -53 -7 -105 q-3 -41 2 -78 q5 -33 26 -51 q23 -20 59 -27 Z"/>
+    <path d="M146 252 q-18 22 -22 60 q-4 36 0 70 q3 27 9 48 l-10 2 q-7 -22 -10 -50 q-4 -35 0 -72 q4 -40 24 -62 Z"/>
+  </g>
+
+  <g fill="none" stroke="#C9A468" stroke-width="2" opacity="0.72" stroke-linecap="round">
+    <path d="M208 236 q32 13 64 0"/>
+    <path d="M200 278 q40 15 80 0"/>
+    <path d="M198 338 q42 15 84 0"/>
+    <path d="M200 396 q40 14 80 0"/>
+    <path d="M240 236 L240 408"/>
+    <path d="M204 240 q-7 84 -5 166"/>
+    <path d="M276 240 q7 84 5 166"/>
+  </g>
+  <g fill="#E3CD9B" opacity="0.92">
+    <circle cx="205" cy="278" r="3.6"/><circle cx="275" cy="278" r="3.6"/>
+    <circle cx="201" cy="338" r="3.6"/><circle cx="279" cy="338" r="3.6"/>
+    <circle cx="240" cy="308" r="3.6"/>
+    <circle cx="206" cy="396" r="3.2"/><circle cx="274" cy="396" r="3.2"/>
+  </g>
+
+  <rect y="470" width="480" height="170" fill="url(#floorS)"/>
+</g>
+<path d="M0 240 A240 240 0 0 1 480 240 L480 640 L0 640 Z" fill="none" stroke="#C9A468" stroke-width="1.3" opacity="0.5"/>
+</svg>
+        </div>
+        <div class="coach-body">
+          <h4>Coach Safti</h4>
+          <div class="role"><span class="en i">Coach</span><span class="ar i">مدرب</span></div>
+          <p class="bio"><span class="en">Specialises in EMS activation and shared goal training for couples. Full credentials publishing shortly.</span><span class="ar">متخصص في تنشيط العضلات بتقنية EMS والتدريب المشترك للأزواج. الاعتمادات الكاملة تُنشر قريبًا.</span></p>
+        </div>
+      </div>
+
+      <div class="coach-card pending reveal">
+        <div class="coach-photo"><div class="plus">+</div></div>
+        <div class="coach-body">
+          <h4><span class="en i">Joining Soon</span><span class="ar i">ينضمون قريبًا</span></h4>
+          <div class="role"><span class="en i">EMS Specialists</span><span class="ar i">مختصو EMS</span></div>
+          <p class="bio"><span class="en">We are onboarding certified coaches now. Demand is outpacing our roster, so early members get first choice.</span><span class="ar">نضم مدربين معتمدين حاليًا. الطلب يكبر أسرع من توسّع فريقنا، لذا الأعضاء الأوائل لهم أولوية الاختيار.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="en i">How It Works</span><span class="ar i">كيف تبدأ</span></div>
+      <h2 class="display"><span class="en">From message to first session in 48 hours</span><span class="ar">من رسالة إلى أول جلسة خلال 48 ساعة</span></h2>
+    </div>
+    <div class="how-grid reveal">
+      <div class="how-step">
+        <div class="num">I</div>
+        <h5><span class="en">Message us</span><span class="ar">راسلنا</span></h5>
+        <p><span class="en">One WhatsApp message. We reply within minutes, not days.</span><span class="ar">رسالة واحدة على واتساب. نرد خلال دقائق، مو أيام.</span></p>
+      </div>
+      <div class="how-step">
+        <div class="num">II</div>
+        <h5><span class="en">Your first session</span><span class="ar">جلستك الأولى</span></h5>
+        <p><span class="en">Your coach comes to you with the full system for 100 SAR, waived completely if you join.</span><span class="ar">مدربك يجيك بكامل الجهاز مقابل 100 ريال، تُلغى بالكامل إذا اشتركت.</span></p>
+      </div>
+      <div class="how-step">
+        <div class="num">III</div>
+        <h5><span class="en">Lock your slots</span><span class="ar">ثبّت مواعيدك</span></h5>
+        <p><span class="en">Choose your sessions and your coach. Same time, same face, every week.</span><span class="ar">اختر جلساتك ومدربك. نفس الوقت ونفس الوجه كل أسبوع.</span></p>
+      </div>
+      <div class="how-step">
+        <div class="num">IV</div>
+        <h5><span class="en">Never train alone</span><span class="ar">ما تتدرب لحالك أبدًا</span></h5>
+        <p><span class="en">Your coach is on WhatsApp 24/7 between sessions, for form, food or motivation.</span><span class="ar">مدربك معك على واتساب 24/7 بين الجلسات، للأداء أو الأكل أو الحماس.</span></p>
+      </div>
+    </div>
+    <div class="suit-band reveal">
+      <div class="suit-figure"><svg viewBox="0 0 260 320" fill="none" aria-hidden="true">
+<ellipse cx="130" cy="300" rx="86" ry="12" fill="#C9A468" opacity="0.07"/>
+<path d="M130 30a26 26 0 1 1 0 52 26 26 0 0 1 0-52z" stroke="#4A3A24" stroke-width="1.6"/>
+<path d="M104 92c-20 6-32 18-36 38-4 22-3 46-1 70 2 26 4 52 5 78h116c1-26 3-52 5-78 2-24 3-48-1-70-4-20-16-32-36-38" stroke="#4A3A24" stroke-width="1.6"/>
+<path d="M68 104c-9 12-13 30-14 52M192 104c9 12 13 30 14 52" stroke="#4A3A24" stroke-width="1.6"/>
+<g stroke="#C9A468" stroke-width="2" opacity="0.85" stroke-linecap="round">
+<path d="M100 112q30 12 60 0"/><path d="M94 152q36 14 72 0"/><path d="M94 200q36 14 72 0"/><path d="M98 244q32 13 64 0"/>
+<path d="M130 112v140"/><path d="M100 116q-6 68 -4 134"/><path d="M160 116q6 68 4 134"/>
+</g>
+<g fill="#E3CD9B"><circle cx="99" cy="152" r="5"/><circle cx="161" cy="152" r="5"/><circle cx="97" cy="200" r="5"/><circle cx="163" cy="200" r="5"/><circle cx="130" cy="176" r="5"/><circle cx="101" cy="244" r="4.4"/><circle cx="159" cy="244" r="4.4"/></g>
+<g stroke="#C9A468" stroke-width="1.2" opacity="0.5"><circle cx="99" cy="152" r="11"/><circle cx="161" cy="152" r="11"/><circle cx="130" cy="176" r="11"/></g>
+</svg></div>
+      <div class="suit-points">
+        <div class="suit-point"><span class="dot"></span><div>
+          <h6><span class="en">Nothing to buy, nothing to store</span><span class="ar">ما تشتري شي ولا تخزّن شي</span></h6>
+          <p><span class="en">The suit, control unit, mats and a fresh liner arrive in a single case and leave with your coach. Your home stays your home.</span><span class="ar">البدلة ووحدة التحكم والمراتب وبطانة نظيفة، كلها توصل في شنطة وحدة وترجع مع مدربك. بيتك يبقى بيتك.</span></p>
+        </div></div>
+        <div class="suit-point"><span class="dot"></span><div>
+          <h6><span class="en">One session, every major muscle group</span><span class="ar">جلسة وحدة تشتغل على كل عضلاتك</span></h6>
+          <p><span class="en">The suit works your chest, back, core, arms and legs at the same time instead of moving through them one exercise at a time. That is why twenty minutes is enough.</span><span class="ar">البدلة تشغّل الصدر والظهر والوسط والذراعين والساقين بنفس الوقت، بدل ما تمشي عليهم تمرين تمرين. وهذا سبب إن 20 دقيقة تكفي.</span></p>
+        </div></div>
+        <div class="suit-point"><span class="dot"></span><div>
+          <h6><span class="en">Set to your body, not to a preset</span><span class="ar">الشدة تتظبط على جسمك أنت</span></h6>
+          <p><span class="en">Your coach calibrates the intensity to you and adjusts it live through the session. You will finish feeling worked, never wrecked.</span><span class="ar">مدربك يضبط الشدة على قد جسمك ويعدّلها معك أثناء الجلسة. تخلص وأنت حاسس إنك اشتغلت، مو منهك.</span></p>
+        </div></div>
+        <div class="suit-point"><span class="dot"></span><div>
+          <h6><span class="en">A clean liner every single visit</span><span class="ar">بطانة نظيفة في كل زيارة</span></h6>
+          <p><span class="en">Your coach fits a fresh liner for you and fully sanitises the system between homes. Nothing you wear has touched another member.</span><span class="ar">مدربك يركّب لك بطانة نظيفة ويعقّم الجهاز بالكامل بين البيوت. ولا شي تلبسه لبسه أحد قبلك.</span></p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--
+  ============================================================
+  TESTIMONIALS BELOW ARE SAMPLE COPY ONLY.
+  These are written as design placeholders to show tone and format.
+  They are NOT real clients. Replace every quote with a genuine,
+  written-consent testimonial from an actual member before this
+  site goes live. Publishing invented testimonials is false
+  advertising and creates real legal exposure in KSA.
+  ============================================================
+-->
+<section class="pad alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="en i">Member Stories</span><span class="ar i">قصص الأعضاء</span></div>
+      <h2 class="display"><span class="en">The people who stopped starting over</span><span class="ar">ناس ما عادوا يبدأون من الصفر</span></h2>
+    </div>
+    <div class="quotes">
+
+      <div class="quote reveal">
+        <div class="mark">&ldquo;</div>
+        <p><span class="en">I paid for a gym for two years and went maybe eleven times. My coach now walks through my door twice a week. I have not missed a session in four months.</span><span class="ar">دفعت اشتراك نادي لمدة سنتين ورحت تقريبًا إحدى عشرة مرة. الحين مدربتي تدق بابي مرتين بالأسبوع، وما فوّتّ جلسة من أربعة أشهر.</span></p>
+        <div class="who"><b>Reem A.</b> <span class="en i">, Al Muhammadiyah, Jeddah</span><span class="ar i">، المحمدية، جدة</span></div>
+      </div>
+
+      <div class="quote reveal">
+        <div class="mark">&ldquo;</div>
+        <p><span class="en">Twelve weeks after my delivery I could not imagine a gym. She came to me, worked around what my body could handle, and never once made me feel rushed.</span><span class="ar">بعد ولادتي بثلاثة أشهر ما كنت أتخيل نفسي أتمرن. جت تدربني في بيتي خطوة بخطوة على قد ما يتحمل جسمي، ولاحظت نتايج من أول أسبوعين، وولا مرة حسّستني إني متأخرة.</span></p>
+        <div class="who"><b>Lama K.</b> <span class="en i">, Obhur, Jeddah</span><span class="ar i">، أبحر، جدة</span></div>
+      </div>
+
+      <div class="quote reveal">
+        <div class="mark">&ldquo;</div>
+        <p><span class="en">My wife and I book the same slot every Sunday and Wednesday. Neither of us cancels anymore, because cancelling means letting the other one down.</span><span class="ar">أنا وزوجتي نحجز نفس الموعد كل أحد وأربعاء. ما صار أحد فينا يلغي، لأن اللي يلغي يخذل الثاني.</span></p>
+        <div class="who"><b>Faisal &amp; Nouf</b> <span class="en i">, Al Shati, Jeddah</span><span class="ar i">، الشاطئ، جدة</span></div>
+      </div>
+
+      <div class="quote reveal">
+        <div class="mark">&ldquo;</div>
+        <p><span class="en">I message my coach at eleven at night about what to order for dinner and get a straight answer. That is what I am actually paying for.</span><span class="ar">أرسل لمدربي الساعة إحدى عشرة بالليل أسأله وش أطلب عشاء، ويجيني رد واضح. هذا اللي أدفع عشانه فعلًا.</span></p>
+        <div class="who"><b>Abdulaziz M.</b> <span class="en i">, Al Masharef, Jeddah</span><span class="ar i">، المشارف، جدة</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer id="book">
+  <div class="wrap">
+    <div class="footer-cta reveal">
+      <h3 class="display"><span class="en">One session is all it takes to decide</span><span class="ar">جلسة وحدة تكفي عشان تقرر</span></h3>
+      <div class="hero-ctas">
+        <a class="btn-primary en i" href="https://wa.me/966500000000?text=Hi%20Pulserra%2C%20I%20want%20to%20book%20my%20first%20session">Book Your First Session On WhatsApp</a>
+        <a class="btn-primary ar i" href="https://wa.me/966500000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AC%D9%84%D8%B3%D8%AA%D9%8A%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89">احجز جلستك الأولى على واتساب</a>
+      </div>
+      <p class="fine"><span class="en">100 SAR for your first session, free the moment you join. No contract. We come to you.</span><span class="ar">100 ريال للجلسة الأولى، ومجانية لحظة اشتراكك. بدون عقد. وإحنا نجيك.</span></p>
+    </div>
+    <div class="footer-bottom">
+      <div class="brandmark">
+        <svg viewBox="0 0 120 120" style="width:24px;height:24px;" shape-rendering="geometricPrecision"><g transform="translate(60,60)"><circle r="46" fill="none" stroke="#C9A468" stroke-width="3.2" opacity="0.55"/><circle r="34" fill="none" stroke="#C9A468" stroke-width="2" opacity="0.28"/><path d="M -30 0 L -16 0 L -10 -17 L -2 15 L 6 -22 L 13 0 L 30 0" fill="none" stroke="#E3CD9B" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+        <div class="wordmark" style="font-size:13px;">Pulserra</div>
+      </div>
+      <div class="links">
+        <a href="#"><span class="en i">Instagram</span><span class="ar i">انستقرام</span></a>
+        <a href="#"><span class="en i">WhatsApp</span><span class="ar i">واتساب</span></a>
+        <a href="#offers"><span class="en i">Memberships</span><span class="ar i">العضويات</span></a>
+      </div>
+      <div><span class="en i">Saudi Arabia</span><span class="ar i">المملكة العربية السعودية</span></div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+  var rm = false;
+  try{ rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  try{
+    if('IntersectionObserver' in window && !rm){
+      document.documentElement.classList.add('js-anim');
+    }
+  }catch(e){}
+
+  function setLang(lang){
+    document.body.className = lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.getElementById('btn-en').classList.toggle('active', lang==='en');
+    document.getElementById('btn-ar').classList.toggle('active', lang==='ar');
+  }
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', ()=>{ header.classList.toggle('scrolled', window.scrollY > 40); }, {passive:true});
+
+  try{
+    if(document.documentElement.classList.contains('js-anim')){
+      const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1});
+      document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+    }
+  }catch(e){
+    document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+  }
+
+  try{ if(typeof THREE === 'undefined') throw new Error('three.js unavailable');
+  (function(){
+    const canvas = document.getElementById('pulse-canvas');
+    const renderer = new THREE.WebGLRenderer({canvas, alpha:true, antialias:true});
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(48, window.innerWidth/window.innerHeight, 0.1, 100);
+    camera.position.set(0,0,9);
+    function resize(){
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      camera.aspect = window.innerWidth/window.innerHeight;
+      camera.updateProjectionMatrix();
+    }
+    resize(); window.addEventListener('resize', resize);
+
+    // ECG-style waveform: flat baseline, small P wave, sharp QRS spike, rounded T wave
+    function pts(width, amp, phase){
+      const p=[], seg=300;
+      for(let i=0;i<=seg;i++){
+        const t=i/seg, x=(t-0.5)*width; let y=0;
+        const sp=(c,w,h)=>{const d=Math.abs(t-c); return d<w*3 ? h*Math.exp(-(d*d)/(2*(w*0.6)*(w*0.6))) : 0;};
+        y+=sp(0.40+phase,0.022,amp*0.16);
+        y+=sp(0.455+phase,0.011,amp*0.26);
+        y-=sp(0.478+phase,0.009,amp*0.46);
+        y+=sp(0.500+phase,0.014,amp*1.00);
+        y-=sp(0.528+phase,0.011,amp*0.40);
+        y+=sp(0.600+phase,0.030,amp*0.24);
+        y+=Math.sin(t*26+phase*8)*amp*0.010;
+        p.push(new THREE.Vector3(x, y, Math.sin(t*4.2+phase*9)*0.45));
+      }
+      return p;
+    }
+
+    const g = new THREE.Group(); scene.add(g);
+    const brass   = new THREE.Color(0xc9a468);
+    const oxblood = new THREE.Color(0x8c3d4b);
+
+    // Five stacked layers, alternating brass and oxblood, receding in depth
+    const layers = [];
+    for(let l=0;l<5;l++){
+      const curve = new THREE.CatmullRomCurve3(pts(19, 2.35, (l-2)*0.013));
+      const geo   = new THREE.TubeGeometry(curve, 300, 0.009 + l*0.005, 8, false);
+      const mat   = new THREE.MeshBasicMaterial({
+        color: (l%2===0) ? brass : oxblood,
+        transparent:true, opacity: 0.46 - l*0.072
+      });
+      const mesh  = new THREE.Mesh(geo, mat);
+      mesh.position.z = -l*0.62;
+      g.add(mesh);
+      layers.push({mesh, curve, base: 0.46 - l*0.072});
+    }
+
+    // Travelling charge: a bright head with a fading tail, running the front curve
+    const lead = layers[0].curve;
+    const charge = new THREE.Group(); g.add(charge);
+    const TAIL = 14, orbs = [];
+    for(let i=0;i<TAIL;i++){
+      const f = 1 - i/TAIL;
+      const o = new THREE.Mesh(
+        new THREE.SphereGeometry(0.030*f + 0.007, 10, 10),
+        new THREE.MeshBasicMaterial({
+          color:new THREE.Color(0xe3cd9b), transparent:true, opacity: Math.pow(f,1.9)*0.85
+        })
+      );
+      charge.add(o); orbs.push(o);
+    }
+
+    g.rotation.x = 0.12; g.position.y = 0.35;
+
+    let t = 0, travel = 0;
+    function animate(){
+      if(!rm){
+        t += 0.0022;
+        travel = (travel + 0.0016) % 1;
+
+        g.rotation.y  = Math.sin(t*0.5)*0.18;
+        g.position.y  = 0.35 + Math.sin(t*0.7)*0.10;
+
+        // Parallax: deeper layers drift slower, which gives the stack real depth
+        layers.forEach((L,i)=>{
+          L.mesh.rotation.z = Math.sin(t*0.34 + i*0.5)*0.012;
+          L.mesh.material.opacity = L.base * (0.82 + 0.18*Math.sin(t*1.1 + i*0.9));
+        });
+
+        // Run the charge along the curve, brightening as it crosses the QRS spike
+        for(let i=0;i<TAIL;i++){
+          let u = travel - i*0.0075;
+          if(u < 0) u += 1;
+          const pos = lead.getPointAt(u);
+          orbs[i].position.copy(pos);
+          const spike = Math.exp(-Math.pow((u-0.5)/0.05,2));
+          orbs[i].material.opacity = Math.pow(1-i/TAIL,1.9) * (0.34 + 0.66*spike);
+        }
+        requestAnimationFrame(animate);
+      }
+      renderer.render(scene,camera);
+    }
+    animate();
+    if(rm){ charge.visible = false; renderer.render(scene,camera); }
+  })();
+  }catch(e){ const c=document.getElementById('pulse-canvas'); if(c) c.style.display='none'; }
+</script>
+<a class="wa en" href="https://wa.me/966500000000?text=Hi%20Pulserra%2C%20I%20want%20to%20book%20my%20first%20session" target="_blank" rel="noopener" aria-label="Message Pulserra on WhatsApp">
+  <span class="tip">Book on WhatsApp</span><svg viewBox="0 0 32 32" fill="#120E07" aria-hidden="true"><path d="M16.04 3.2c-7.06 0-12.8 5.73-12.8 12.79 0 2.26.59 4.46 1.71 6.4L3.2 28.8l6.58-1.72a12.76 12.76 0 0 0 6.25 1.62h.01c7.05 0 12.79-5.74 12.79-12.8 0-3.42-1.33-6.63-3.75-9.05a12.7 12.7 0 0 0-9.04-3.75zm0 23.31h-.01a10.6 10.6 0 0 1-5.42-1.49l-.39-.23-4.03 1.05 1.08-3.93-.25-.4a10.6 10.6 0 0 1-1.63-5.67c0-5.87 4.78-10.64 10.65-10.64 2.84 0 5.51 1.11 7.52 3.12a10.57 10.57 0 0 1 3.12 7.53c0 5.87-4.78 10.66-10.64 10.66zm5.84-7.98c-.32-.16-1.89-.94-2.19-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.03-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.89-1.78-2.21-.19-.32-.02-.5.14-.66.15-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55l-.61-.01c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65s1.14 3.08 1.3 3.29c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.75.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>
+</a>
+<a class="wa ar" href="https://wa.me/966500000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AC%D9%84%D8%B3%D8%AA%D9%8A%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89" target="_blank" rel="noopener" aria-label="راسل Pulserra على واتساب">
+  <span class="tip">احجز عبر واتساب</span><svg viewBox="0 0 32 32" fill="#120E07" aria-hidden="true"><path d="M16.04 3.2c-7.06 0-12.8 5.73-12.8 12.79 0 2.26.59 4.46 1.71 6.4L3.2 28.8l6.58-1.72a12.76 12.76 0 0 0 6.25 1.62h.01c7.05 0 12.79-5.74 12.79-12.8 0-3.42-1.33-6.63-3.75-9.05a12.7 12.7 0 0 0-9.04-3.75zm0 23.31h-.01a10.6 10.6 0 0 1-5.42-1.49l-.39-.23-4.03 1.05 1.08-3.93-.25-.4a10.6 10.6 0 0 1-1.63-5.67c0-5.87 4.78-10.64 10.65-10.64 2.84 0 5.51 1.11 7.52 3.12a10.57 10.57 0 0 1 3.12 7.53c0 5.87-4.78 10.66-10.64 10.66zm5.84-7.98c-.32-.16-1.89-.94-2.19-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.03-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.89-1.78-2.21-.19-.32-.02-.5.14-.66.15-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55l-.61-.01c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65s1.14 3.08 1.3 3.29c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.75.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>
+</a>
+</body>
+</html>

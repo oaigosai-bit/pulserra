@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120"><title>Pulserra icon</title><g transform="translate(60,60) scale(1.0)">
+  <circle r="46" fill="none" stroke="#C9A468" stroke-width="1.5" opacity="0.5"/>
+  <circle r="34" fill="none" stroke="#C9A468" stroke-width="1.0" opacity="0.24"/>
+  <path d="M -30 0 L -16 0 L -10 -17 L -2 15 L 6 -22 L 13 0 L 30 0"
+        fill="none" stroke="#E3CD9B" stroke-width="3.0"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
