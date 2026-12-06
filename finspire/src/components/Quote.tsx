@@ -1,10 +1,9 @@
 import React from "react";
 import { color, font, type } from "../theme/tokens";
-import { Rule } from "./Type";
 
 export const QuoteBlock: React.FC<{ text: string; width: number }> = ({ text, width }) => (
   <div style={{ width, position: "relative" }}>
-    <svg width={74} height={58} viewBox="0 0 100 80" style={{ display: "block", marginBottom: 34 }}>
+    <svg width={58} height={46} viewBox="0 0 100 80" style={{ display: "block", marginBottom: 24 }}>
       {[0, 56].map((dx) => (
         <path
           key={dx}
@@ -21,6 +20,7 @@ export const QuoteBlock: React.FC<{ text: string; width: number }> = ({ text, wi
         letterSpacing: type.quote.tracking,
         fontWeight: font.weight.regular,
         color: color.ink,
+        whiteSpace: "pre-line",
       }}
     >
       {text}
@@ -28,16 +28,15 @@ export const QuoteBlock: React.FC<{ text: string; width: number }> = ({ text, wi
   </div>
 );
 
+/** Name and a second line, set under the shared orange rule. */
 export const Attribution: React.FC<{ name: string; org: string }> = ({ name, org }) => (
-  <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-    <Rule width={56} />
+  <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
     <div
       style={{
         fontSize: type.name.size,
         lineHeight: type.name.lineHeight,
         fontWeight: font.weight.medium,
         color: color.ink,
-        marginTop: 8,
       }}
     >
       {name}

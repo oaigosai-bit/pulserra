@@ -3,8 +3,8 @@ import { Still } from "remotion";
 import { formats } from "./theme/tokens";
 import { CoverScene } from "./scenes/CoverScene";
 import { SpeakerInsightScene } from "./scenes/SpeakerInsightScene";
-import { FounderWorkshopScene } from "./scenes/FounderWorkshopScene";
-import { cover, founderWorkshop, speakerInsight } from "./content/copy";
+import { FounderShowcaseScene } from "./scenes/FounderShowcaseScene";
+import { cover, founderShowcase, speakerInsight } from "./content/copy";
 
 /**
  * Phase 1: three static key frames for direction sign-off.
@@ -19,21 +19,21 @@ export const RemotionRoot: React.FC = () => {
         component={CoverScene}
         width={width}
         height={height}
-        defaultProps={{ content: cover, review: true }}
+        defaultProps={{ content: cover }}
       />
       <Still
         id="SpeakerInsight"
         component={SpeakerInsightScene}
         width={width}
         height={height}
-        defaultProps={{ content: speakerInsight, review: true }}
+        defaultProps={{ content: speakerInsight }}
       />
       <Still
-        id="FounderWorkshop"
-        component={FounderWorkshopScene}
+        id="FounderShowcase"
+        component={FounderShowcaseScene}
         width={width}
         height={height}
-        defaultProps={{ content: founderWorkshop, review: true }}
+        defaultProps={{ content: founderShowcase }}
       />
     </>
   );

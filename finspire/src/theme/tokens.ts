@@ -62,6 +62,22 @@ export const layout = {
   gap: { xs: 12, s: 20, m: 32, l: 56, xl: 88 },
 } as const;
 
+/**
+ * Shared key-frame grid: every frame uses the same photo card and text lines,
+ * so the three frames line up exactly when placed side by side.
+ */
+export const grid = {
+  photo: { x: 104, y: 270, w: 872, h: 900 },
+  /** First line of the text block under the photo */
+  textTop: 1244,
+  /** Orange rule line, identical on every frame */
+  ruleTop: 1504,
+  /** Content under the rule (lockup or attribution) */
+  belowRule: 1536,
+  /** Pill inset inside the photo card */
+  pillInset: 32,
+} as const;
+
 export const rule = {
   /** Short orange rule used under headlines in the approved frames */
   width: 84,

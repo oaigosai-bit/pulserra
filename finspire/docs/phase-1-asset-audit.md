@@ -28,14 +28,15 @@ Client files (photography, logos, copy, renders) are kept out of this public rep
 
 Not used: AI-generated or AI-altered images found in the Figma file (Magnific and similar backgrounds, expanded or retouched imagery, cut-outs).
 
-## 3. Phase 1 key frames (1080 × 1920)
+## 3. Phase 1 key frames, final (1080 × 1920)
 
-1. **Cover**: room-wide shot of founders at work, headline, orange rule, DTV | SNB lockup.
-2. **Speaker insight (Day 1, SNB)**: speaker with founders in the foreground, quote-led.
-3. **Founder workshop (Day 2)**: tight founder photo, question-led headline.
+All three frames share one grid (`grid` in `src/theme/tokens.ts`): header, 872 × 900 photo card, text block, orange rule and a line under it.
 
-Render with `npx remotion still src/index.ts <Cover|SpeakerInsight|FounderWorkshop> out/<id>.png`.
-Pass `--props='{"review":false}'` to hide the review strip.
+1. **Cover**: founders at work across the room, headline, DTV | SNB lockup.
+2. **Speaker insight (Day 1, SNB)**: speaker with founders in the foreground, short quote excerpt.
+3. **Founder showcase**: two founders in conversation, no label on the photo.
+
+Render with `npx remotion still src/index.ts <Cover|SpeakerInsight|FounderShowcase> out/<id>.png`.
 
 ## 4. Open items before publishing
 

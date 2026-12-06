@@ -24,25 +24,21 @@ export type Copy = {
 export type CoverContent = {
   eyebrow: string;
   headline: Copy;
-  /** Part of the headline drawn in the accent colour (usually the final mark) */
-  lead: Copy;
-  chip: string;
+  pill: string;
   photo: PhotoAsset;
 };
 
 export type SpeakerInsightContent = {
-  dayChip: string;
-  topicChip: string;
+  pill: string;
   quote: Copy;
   speakerName: Copy;
   speakerOrg: Copy;
   photo: PhotoAsset;
 };
 
-export type FounderWorkshopContent = {
-  dayChip: string;
+export type FounderShowcaseContent = {
   headline: Copy;
-  lead: Copy;
-  founderCredit: Copy;
+  creditName: Copy;
+  creditSub: Copy;
   photo: PhotoAsset;
 };
