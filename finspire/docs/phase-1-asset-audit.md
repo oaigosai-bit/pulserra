@@ -1,66 +1,51 @@
 # Finspire Cohort 1 · Day 1 & 2 Wrap-Up
-## Phase 1 asset audit and missing requirements
+## Phase 1: asset audit, direction and open items
 
-Audited 6 December 2026. Format: a short video slideshow built in Remotion, not a swipe carousel.
+Updated 6 December 2026. Format: a short video (9:16 master) built in Remotion, not a swipe carousel.
+Client files (photography, logos, copy, renders) are kept out of this public repository.
 
 ## 1. What is available
 
 | Asset | Status | Notes |
 |---|---|---|
-| Storytelling brief (`Finspire_Day_1_and_2_Wrap_Up_Brief.md`) | Received | Storyline, 8-beat structure, copy, quotes and approval caveats. This is the only Finspire file supplied. |
-| Brand guidelines (logo, colour, type, co-branding rules) | **Missing** | Not uploaded. Nothing in Google Drive. No Figma file link given. |
-| Original event photography, Day 1 and Day 2 | **Missing** | No photos supplied. The brief requires original photography only, so nothing can be substituted. |
-| Design references / moodboard | **Missing** | Not supplied. |
-| Rejected agency work | **Missing** | Not supplied, and no notes on why it was rejected. |
-| Finspire / DTV / SNB / MISA logo files | **Missing** | Vector (SVG or PDF) needed, with lockup and clear-space rules. |
-| Fonts | **Missing** | Brand typefaces, licensed for video, in Latin and Arabic if Arabic is used. |
-| Figma | Partly available | The connected Figma account holds a **View** seat on a Starter team, and no Finspire file was linked. Reading a shared file works; editing in Figma does not. |
-| Remotion project | Ready | `finspire/` scaffolded, Studio runs, Remotion skills installed. |
+| Storytelling brief | Received | Storyline, beats, copy and approval caveats. |
+| Brand system (Figma) | Received | Approved launch and teaser frames: white / warm off-white grounds, slate wordmark, charcoal type, orange full stops and short orange rules, full-colour DTV and SNB lockup. |
+| Logos | Received | Finspire wordmark (vector), DTV (vector and colour), SNB (colour raster, vector preferred). |
+| Event photography | Received | FRQ Studio coverage, Day 1 and Day 2, full resolution. |
+| Founder interviews | Received | 13 min vertical video, about six founders. Not yet transcribed. |
+| Rejected agency work | Reviewed | Earlier wrap-up video. Used only as a list of what to avoid. |
+| Brand typeface | **Licence missing** | Neo Sans Std is the headline face in Figma. 42dot Sans (open licence, used in the approved teaser) stands in until Neo Sans files and a video licence are supplied. |
 
-Google Drive was searched for "Finspire", "DTV", "SNB", "Bootcamp", "Cohort", "brand", "Dhahran" and "fintech", plus every file changed since 25 November. The DTV files found (Cannes event pack, camera request, content direction overview, DVP Cohort 2 case studies) are not Finspire material and were not used.
+## 2. What the rejected video got wrong, and what this direction does instead
 
-## 2. Blocking gaps for the three static compositions
-
-| Composition | Needs before it can be designed |
+| Rejected video | This direction |
 |---|---|
-| **A. Cover** ("What can change in two days?") | Brand kit; one strong wide room shot showing founders, not the stage. |
-| **B. Speaker insight** (Ahmed Alyousef, SNB) | Photo of Ahmed **with founders**, not a podium portrait; Ahmed's confirmed title; SNB approval of the quote; SNB logo and co-branding rule. |
-| **C. Founder-focused workshop scene** (Day 2 customer clinic) | Day 2 photos of founders working, ideally showing real workshop outputs; confirmation the session ran; consent to show the founders and anything legible on their work. |
+| Dark navy cards with orange glows | The approved light Finspire system from Figma |
+| Background-removed speaker cut-outs | Whole, uncut photographs shown as taken |
+| Speaker-led beats; founders appear late | Founders lead; speakers appear with founders in frame |
+| Small type and dark washes over group shots | Large editorial type, no colour washes on photos |
+| Unapproved quotes | Every line carries an approval status; review renders list anything not approved |
 
-## 3. Content approvals still open (from the brief)
+Not used: AI-generated or AI-altered images found in the Figma file (Magnific and similar backgrounds, expanded or retouched imagery, cut-outs).
 
-1. SNB quote: "Our aim is: we're adding value, and we're growing together." Needs speaker approval.
-2. MISA excerpt (Karim Samakie). Needs speaker approval.
-3. The revised SNB and MISA endorsements are **on hold**. They will not be used, and nothing will suggest guaranteed banking partnerships, licences or residency.
-4. Day 2 delivery and actual outcomes. The current Day 2 copy is planned, not verified.
-5. Founder testimonial for beat 07. Not yet captured.
-6. Names and titles for all speakers, and the social tags.
-7. The "Business Model & Market" session speaker is still to be confirmed.
+## 3. Phase 1 key frames (1080 × 1920)
 
-## 4. Video spec decisions needed
+1. **Cover**: room-wide shot of founders at work, headline, orange rule, DTV | SNB lockup.
+2. **Speaker insight (Day 1, SNB)**: speaker with founders in the foreground, quote-led.
+3. **Founder workshop (Day 2)**: tight founder photo, question-led headline.
 
-| Decision | Proposal, to confirm |
-|---|---|
-| Aspect ratios | Master 1080 × 1350 (4:5) for LinkedIn and Instagram feed, plus a 1080 × 1920 (9:16) Stories cut. Add 16:9 only if needed. |
-| Length | 45–60 s, about 8 beats of 5–7 s each. |
-| Frame rate | 30 fps. |
-| Audio | A licensed music track, or silent with captions. Is there approved audio? |
-| Language | English only, or English and Arabic? This changes the layout system. |
-| Motion | Slow push-ins on photos, masked reveals, line-by-line type. No flashy transitions. |
+Render with `npx remotion still src/index.ts <Cover|SpeakerInsight|FounderWorkshop> out/<id>.png`.
+Pass `--props='{"review":false}'` to hide the review strip.
 
-## 5. Production approach once assets arrive
+## 4. Open items before publishing
 
-- All brand values (colour, type scale, spacing, safe margins, motion timing) live in one `src/theme/tokens.ts`. No values are hard-coded in components.
-- Reusable components: `PhotoFrame`, `Headline`, `QuoteBlock`, `Attribution`, `DayMarker`, `PartnerLockup`, `SafeArea`.
-- Each composition is registered as a `<Still>` for review, then promoted to a `<Composition>` for motion after sign-off.
-- Every photo carries its source file name and approval status in data, so unapproved assets can't slip through.
-
-## 6. Requested from the team
-
-1. Finspire brand guidelines (PDF) and the Figma file link, if there is one.
-2. Logo packs: Finspire, DTV, SNB, MISA.
-3. Brand font files, or the font names and licences.
-4. Day 1 and Day 2 photo selects (originals, full resolution), with names of the people shown.
-5. The rejected agency work, with the feedback given.
-6. Any design references the client has approved.
-7. Status of the quote approvals and the Day 2 confirmation.
+1. Speaker approval for the quotes named in the brief.
+2. Confirmation that the Day 2 sessions ran as planned, and what founders actually produced.
+3. Names and consent for founders shown in close-ups (for example the Fineksi team).
+4. Speaker names and titles as they should appear.
+5. Startup count used in the cover copy.
+6. Neo Sans Std font files with a licence that covers video.
+7. Vector SNB logo and lockup clear-space rules.
+8. Founder interview transcripts (or approval to transcribe them) for the founder-voice beat.
+9. Music or audio direction, and whether an Arabic version is needed.
+10. Instagram feed 4:5 adaptation, after the 9:16 direction is approved.

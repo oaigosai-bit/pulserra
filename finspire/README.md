@@ -1,54 +1,21 @@
-# Remotion video
+# Finspire Cohort 1 · Day 1 & 2 wrap-up
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+Remotion project for the Finspire wrap-up video.
 
-Welcome to your Remotion project!
+- `src/theme/tokens.ts`: colours, type scale, grid and motion values (from the Finspire Figma brand frames)
+- `src/components/`: reusable building blocks (Page, Header, PhotoCard, Headline, QuoteBlock, Chip, PartnerLockup, ReviewNote)
+- `src/scenes/`: one file per scene
+- `src/content/` and `public/assets/`: client copy, photography and logos. **Not committed** (this repository is public). Get them from the project drive.
 
-## Commands
-
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
-```
-
-**Start Preview**
-
-```console
+```bash
+npm i
 npm run dev
 ```
 
-**Render video**
+Render a still (this environment uses the pre-installed Chromium):
 
-```console
-npx remotion render
+```bash
+npx remotion still src/index.ts Cover out/Cover.png --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
 ```
 
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Fonts: 42dot Sans (SIL Open Font License, see `public/fonts/OFL-42dot-Sans.txt`) stands in for Neo Sans Std.

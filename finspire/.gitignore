@@ -5,3 +5,7 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Client assets: event photography, brand files and unapproved copy stay out of this public repo
+public/assets/
+src/content/
