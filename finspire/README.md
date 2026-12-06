@@ -4,7 +4,8 @@ Remotion project for the Finspire wrap-up video.
 
 - `src/theme/tokens.ts`: colours, type scale, grid and motion values (from the Finspire Figma brand frames)
 - `src/components/`: reusable building blocks (Page, Header, PhotoCard, Headline, QuoteBlock, Chip, PartnerLockup, ReviewNote)
-- `src/scenes/`: one file per scene
+- `src/scenes/`: the three approved key frames (stills)
+- `src/video/`: the full wrap-up film (`WrapUp` composition), built on the same grid
 - `src/content/` and `public/assets/`: client copy, photography and logos. **Not committed** (this repository is public). Get them from the project drive.
 
 ```bash
@@ -12,9 +13,10 @@ npm i
 npm run dev
 ```
 
-Render a still (this environment uses the pre-installed Chromium):
+Render the film or a still (this environment uses the pre-installed Chromium):
 
 ```bash
+npx remotion render src/index.ts WrapUp out/WrapUp.mp4 --crf=16 --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
 npx remotion still src/index.ts Cover out/Cover.png --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
 ```
 

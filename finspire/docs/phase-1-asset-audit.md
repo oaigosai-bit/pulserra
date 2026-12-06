@@ -38,7 +38,11 @@ All three frames share one grid (`grid` in `src/theme/tokens.ts`): header, 872 Ã
 
 Render with `npx remotion still src/index.ts <Cover|SpeakerInsight|FounderShowcase> out/<id>.png`.
 
-## 4. Open items before publishing
+## 4. Wrap-up film (WrapUp, 37 s, 1080 Ã— 1920, 30 fps, silent)
+
+Eight beats from the brief on the same grid: hook, SNB quote, MISA, three Day 2 founder questions, founder showcase, closing with the Cohort 01 group. The header and photo card stay fixed; each new photo wipes up inside the card, type rises line by line, the orange rule draws in, and photos push in slowly.
+
+## 5. Open items before publishing
 
 1. Speaker approval for the quotes named in the brief.
 2. Confirmation that the Day 2 sessions ran as planned, and what founders actually produced.
@@ -47,6 +51,7 @@ Render with `npx remotion still src/index.ts <Cover|SpeakerInsight|FounderShowca
 5. Startup count used in the cover copy.
 6. Neo Sans Std font files with a licence that covers video.
 7. Vector SNB logo and lockup clear-space rules.
-8. Founder interview transcripts (or approval to transcribe them) for the founder-voice beat.
-9. Music or audio direction, and whether an Arabic version is needed.
-10. Instagram feed 4:5 adaptation, after the 9:16 direction is approved.
+8. Day 2 session credits (Munthir Alsheddie, Ali Abusalah, Taha Nasir) and Taha's session confirmation.
+9. Founder interview transcripts (or approval to transcribe them) for the founder-voice beat.
+10. Music or audio direction, and whether an Arabic version is needed.
+11. Instagram feed 4:5 adaptation, after the 9:16 direction is approved.

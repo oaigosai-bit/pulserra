@@ -1,9 +1,14 @@
 import React from "react";
 import { color, font, type } from "../theme/tokens";
 
-export const QuoteBlock: React.FC<{ text: string; width: number }> = ({ text, width }) => (
+export const QuoteBlock: React.FC<{
+  text: string;
+  width: number;
+  markStyle?: React.CSSProperties;
+  textStyle?: React.CSSProperties;
+}> = ({ text, width, markStyle, textStyle }) => (
   <div style={{ width, position: "relative" }}>
-    <svg width={58} height={46} viewBox="0 0 100 80" style={{ display: "block", marginBottom: 24 }}>
+    <svg width={58} height={46} viewBox="0 0 100 80" style={{ display: "block", marginBottom: 24, ...markStyle }}>
       {[0, 56].map((dx) => (
         <path
           key={dx}
@@ -21,6 +26,7 @@ export const QuoteBlock: React.FC<{ text: string; width: number }> = ({ text, wi
         fontWeight: font.weight.regular,
         color: color.ink,
         whiteSpace: "pre-line",
+        ...textStyle,
       }}
     >
       {text}

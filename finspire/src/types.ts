@@ -42,3 +42,14 @@ export type FounderShowcaseContent = {
   creditSub: Copy;
   photo: PhotoAsset;
 };
+
+/** One beat of the wrap-up video, laid out on the shared key-frame grid. */
+export type Beat = {
+  id: string;
+  /** Seconds the beat holds before the next photo starts to reveal */
+  seconds: number;
+  photo: PhotoAsset;
+  pill?: string;
+  main: { kind: "headline"; copy: Copy } | { kind: "quote"; copy: Copy };
+  below: { kind: "lockup" } | { kind: "credit"; name: Copy; sub: Copy };
+};

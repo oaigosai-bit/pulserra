@@ -24,7 +24,8 @@ export const Headline: React.FC<{
   width?: number;
   weight?: number;
   colorOverride?: string;
-}> = ({ text, scale = "headline", width, weight = font.weight.regular, colorOverride }) => {
+  lineStyle?: (index: number) => React.CSSProperties;
+}> = ({ text, scale = "headline", width, weight = font.weight.regular, colorOverride, lineStyle }) => {
   const t = type[scale];
   const lines = text.split("\n");
   return (
@@ -39,7 +40,7 @@ export const Headline: React.FC<{
       }}
     >
       {lines.map((line, i) => (
-        <div key={i}>{i === lines.length - 1 ? withAccentMark(line) : line}</div>
+        <div key={i} style={lineStyle?.(i)}>{i === lines.length - 1 ? withAccentMark(line) : line}</div>
       ))}
     </div>
   );

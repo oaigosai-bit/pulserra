@@ -18,8 +18,9 @@ export const PhotoCard: React.FC<{
   zoom?: number;
   /** top-left, top-right, bottom-right, bottom-left */
   radius?: Corners;
+  style?: React.CSSProperties;
   children?: React.ReactNode;
-}> = ({ photo, x, y, w, h, zoom = 1, radius = [0, 0, 0, 0], children }) => {
+}> = ({ photo, x, y, w, h, zoom = 1, radius = [0, 0, 0, 0], style, children }) => {
   const scale = Math.max(w / photo.width, h / photo.height) * zoom;
   const dw = photo.width * scale;
   const dh = photo.height * scale;
@@ -37,6 +38,7 @@ export const PhotoCard: React.FC<{
         overflow: "hidden",
         borderRadius: radius.map((r) => `${r}px`).join(" "),
         background: "#D9D4CF",
+        ...style,
       }}
     >
       <Img
